@@ -1,14 +1,14 @@
 Child Pages
 
 * [Communication Tooling](https://github.com/sbailleu/TEST-Labs-Engagement-Methodology/wiki/Communication-Tooling)
-* [Customer Surveys](https://github.com/sbailleu/TEST-Labs-Engagement-Methodology/wiki/Engagement-Ideas-to-Keep-Things-Fun)
+* Customer Surveys
     * CSAT Survey Instructions (KeySurvey)
 * Delivery Manager Prep Checklist for Labs Engagements
     * Client Engagement Lab Checklist
     * Mountain View Lab Engagement Checklist
     * PM Tool Setup Checklist
 * Discovery Sessions
-* Engagement Ideas to Keep Things Fun
+* [Engagement Ideas to Keep Things Fun](https://github.com/sbailleu/TEST-Labs-Engagement-Methodology/wiki/Engagement-Ideas-to-Keep-Things-Fun)
 * High Level Sprint Structure
 * Labs Participant Evaluation
     * Hacker Rank
