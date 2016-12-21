@@ -1,7 +1,7 @@
 Child Pages
 
 * [Communication Tooling](https://github.com/sbailleu/TEST-Labs-Engagement-Methodology/wiki/Communication-Tooling)
-* Customer Surveys
+* [Customer Surveys](https://github.com/sbailleu/TEST-Labs-Engagement-Methodology/wiki/Engagement-Ideas-to-Keep-Things-Fun)
     * CSAT Survey Instructions (KeySurvey)
 * Delivery Manager Prep Checklist for Labs Engagements
     * Client Engagement Lab Checklist
