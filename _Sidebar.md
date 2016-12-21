@@ -4,7 +4,7 @@ Child Pages
 * [Customer Surveys](https://github.com/sbailleu/TEST-Labs-Engagement-Methodology/wiki/Customer-Surveys)
     * [CSAT Survey Instructions (KeySurvey)](https://github.com/sbailleu/TEST-Labs-Engagement-Methodology/wiki/CSAT-Survey-Instructions-(KeySurvey))
 * [Delivery Manager Prep Checklist for Labs Engagements](https://github.com/sbailleu/TEST-Labs-Engagement-Methodology/wiki/Delivery-Manager-Prep-Checklist-for-Labs-Engagements)
-    * Client Engagement Lab Checklist
+    * [Client Engagement Lab Checklist](https://github.com/sbailleu/TEST-Labs-Engagement-Methodology/wiki/Client-Engagement-Lab-Checklist)
     * Mountain View Lab Engagement Checklist
     * PM Tool Setup Checklist
 * Discovery Sessions
