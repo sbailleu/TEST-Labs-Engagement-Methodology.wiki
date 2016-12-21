@@ -20,8 +20,7 @@ Here is a list of items that Red Hat recommends at a customer location to help r
 | [ ] | Comfortable Chairs | Client | * 1 comfortable desk chair per person with adjustable height |
 | [ ] | Full Workspace Setup| Client | * A working environment that includes a Monitor, Keyboard, Mouse, and additional power outlets |
 | [ ] | Main Working Area | Client | * A single area (or conference room) that contains enough desks/space to host 10-12 people |
-| [ ] | Ceremony room AND Breakout room | Client | * 1 breakout room that can accommodate the full team and includes a Monitor/TV/Projector, a conference phone, and a giant white board on a priority basis - **If fully dedicated, this replaces the desk/tables request**
-* At least 1 smaller breakout room that can accommodate 4 people including a Monitor/TV/Projector, a conference phone, and a large white board on a **permanent basis** |
+| [ ] | Ceremony room AND Breakout room | Client | * 1 breakout room that can accommodate the full team and includes a Monitor/TV/Projector, a conference phone, and a giant white board on a priority basis - **If fully dedicated, this replaces the desk/tables request** * At least 1 smaller breakout room that can accommodate 4 people including a Monitor/TV/Projector, a conference phone, and a large white board on a **permanent basis** |
 | [ ] | Basic Refreshments | Client | * Water/ice dispenser with cups * Coffee dispenser, coffee bags, and filters |
 
 
