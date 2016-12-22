@@ -7,7 +7,7 @@ Child Pages
     * [Client Engagement Lab Checklist](https://github.com/sbailleu/TEST-Labs-Engagement-Methodology/wiki/Client-Engagement-Lab-Checklist)
     * [Mountain View Lab Engagement Checklist](https://github.com/sbailleu/TEST-Labs-Engagement-Methodology/wiki/Mountain-View-Lab-Engagement-Checklist)
     * [PM Tool Setup Checklist](https://github.com/sbailleu/TEST-Labs-Engagement-Methodology/wiki/PM-Tool-Setup-Checklist)
-* Discovery Sessions
+* [https://github.com/sbailleu/TEST-Labs-Engagement-Methodology/wiki/Discovery-Sessions](https://github.com/sbailleu/TEST-Labs-Engagement-Methodology/wiki/Discovery-Sessions)
 * [Engagement Ideas to Keep Things Fun](https://github.com/sbailleu/TEST-Labs-Engagement-Methodology/wiki/Engagement-Ideas-to-Keep-Things-Fun)
 * High Level Sprint Structure
 * Labs Participant Evaluation
