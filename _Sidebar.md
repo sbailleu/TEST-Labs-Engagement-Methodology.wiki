@@ -12,6 +12,7 @@ Child Pages
 * [High Level Sprint Structure](https://github.com/sbailleu/TEST-Labs-Engagement-Methodology/wiki/High-Level-Sprint-Structure)
 * [Labs Participant Evalutation](https://github.com/sbailleu/TEST-Labs-Engagement-Methodology/wiki/Labs-Participant-Evaluation)
     * [Hacker Rank](https://github.com/sbailleu/TEST-Labs-Engagement-Methodology/wiki/Hacker-Rank)
+        * [Manual Validation Questions Procedure](https://github.com/sbailleu/TEST-Labs-Engagement-Methodology/wiki/Manual-Validation-Questions-Procedure)
 * Training and Onboarding New Members
     * Engagement Residency Participant Reference Guide
     * Training Course Catalog for Labs Participants
