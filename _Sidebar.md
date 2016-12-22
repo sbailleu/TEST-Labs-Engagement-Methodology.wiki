@@ -6,7 +6,7 @@ Child Pages
 * [Delivery Manager Prep Checklist for Labs Engagements](https://github.com/sbailleu/TEST-Labs-Engagement-Methodology/wiki/Delivery-Manager-Prep-Checklist-for-Labs-Engagements)
     * [Client Engagement Lab Checklist](https://github.com/sbailleu/TEST-Labs-Engagement-Methodology/wiki/Client-Engagement-Lab-Checklist)
     * [Mountain View Lab Engagement Checklist](https://github.com/sbailleu/TEST-Labs-Engagement-Methodology/wiki/Mountain-View-Lab-Engagement-Checklist)
-    * PM Tool Setup Checklist
+    * [PM Tool Setup Checklist](https://github.com/sbailleu/TEST-Labs-Engagement-Methodology/wiki/PM-Tool-Setup-Checklist)
 * Discovery Sessions
 * [Engagement Ideas to Keep Things Fun](https://github.com/sbailleu/TEST-Labs-Engagement-Methodology/wiki/Engagement-Ideas-to-Keep-Things-Fun)
 * High Level Sprint Structure
