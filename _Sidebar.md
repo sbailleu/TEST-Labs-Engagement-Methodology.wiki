@@ -10,7 +10,7 @@ Child Pages
 * [https://github.com/sbailleu/TEST-Labs-Engagement-Methodology/wiki/Discovery-Sessions](https://github.com/sbailleu/TEST-Labs-Engagement-Methodology/wiki/Discovery-Sessions)
 * [Engagement Ideas to Keep Things Fun](https://github.com/sbailleu/TEST-Labs-Engagement-Methodology/wiki/Engagement-Ideas-to-Keep-Things-Fun)
 * [High Level Sprint Structure](https://github.com/sbailleu/TEST-Labs-Engagement-Methodology/wiki/High-Level-Sprint-Structure)
-* Labs Participant Evaluation
+* [Labs Participant Evalutation](https://github.com/sbailleu/TEST-Labs-Engagement-Methodology/wiki/Labs-Participant-Evaluation)
     * Hacker Rank
 * Training and Onboarding New Members
     * Engagement Residency Participant Reference Guide
