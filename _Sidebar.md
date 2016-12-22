@@ -13,6 +13,6 @@ Child Pages
 * [Labs Participant Evalutation](https://github.com/sbailleu/TEST-Labs-Engagement-Methodology/wiki/Labs-Participant-Evaluation)
     * [Hacker Rank](https://github.com/sbailleu/TEST-Labs-Engagement-Methodology/wiki/Hacker-Rank)
         * [Manual Validation Questions Procedure](https://github.com/sbailleu/TEST-Labs-Engagement-Methodology/wiki/Manual-Validation-Questions-Procedure)
-* Training and Onboarding New Members
+* [Training and Onboarding New Members](https://github.com/sbailleu/TEST-Labs-Engagement-Methodology/wiki/Training-and-Onboarding-New-Members)
     * Engagement Residency Participant Reference Guide
     * Training Course Catalog for Labs Participants
